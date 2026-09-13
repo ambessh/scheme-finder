@@ -1,0 +1,245 @@
+[
+  {
+    "id": "scheme-1",
+    "slug": "sui",
+    "titleHindi": "Stand-Up India",
+    "titleEnglish": "Stand-Up India",
+    "shortDescription": "Stand-Up India",
+    "state": "all",
+    "category": [
+      "business",
+      "woman"
+    ],
+    "gender": "all",
+    "minAge": 18,
+    "maxAge": 65,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "₹10 Lakh se ₹1 Crore tak ka bank loan (SC/ST ya Mahila udyamiyo ke liye)",
+    "requiredDocuments": [
+      "Identity Proof",
+      "Bank Passbook",
+      "Project Report",
+      "Caste Certificate (if SC/ST)"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/sui",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-2",
+    "slug": "pmsby",
+    "titleHindi": "Pradhan Mantri Suraksha Bima Yojana",
+    "titleEnglish": "Pradhan Mantri Suraksha Bima Yojana",
+    "shortDescription": "Pradhan Mantri Suraksha Bima Yojana",
+    "state": "all",
+    "category": [
+      "general",
+      "farmer",
+      "youth"
+    ],
+    "gender": "all",
+    "minAge": 18,
+    "maxAge": 70,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "₹2 Lakh ka durghatna bima (Accidental Insurance) sirf ₹20/saal mein",
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Bank Savings Account",
+      "Auto-debit Consent"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/pmsby",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-3",
+    "slug": "sfava",
+    "titleHindi": "Scheme For Financial Assistance For Veteran Artists",
+    "titleEnglish": "Scheme For Financial Assistance For Veteran Artists",
+    "shortDescription": "Scheme For Financial Assistance For Veteran Artists",
+    "state": "all",
+    "category": [
+      "senior",
+      "general"
+    ],
+    "gender": "all",
+    "minAge": 60,
+    "maxAge": 100,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "₹6,000 prati mah financial allowance vridh kalakaro ke liye",
+    "requiredDocuments": [
+      "Age Proof",
+      "Art/Culture Work Contribution Proof",
+      "Income Certificate"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/sfava",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-4",
+    "slug": "famdpwog",
+    "titleHindi": "Financial Assistance For The Marriage Of Daughters Of Poor Widows And Orphan Girls",
+    "titleEnglish": "Financial Assistance For The Marriage Of Daughters Of Poor Widows And Orphan Girls",
+    "shortDescription": "Financial Assistance For The Marriage Of Daughters Of Poor Widows And Orphan Girls",
+    "state": "all",
+    "category": [
+      "woman",
+      "general"
+    ],
+    "gender": "female",
+    "minAge": 18,
+    "maxAge": 40,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "Vidhwa mahilaon ki betiyo ya anath ladkiyo ki shadi ke liye direct arthik anudan",
+    "requiredDocuments": [
+      "Death Certificate of Father/Husband",
+      "Income Certificate",
+      "Bride Age Proof",
+      "Bank Passbook"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/famdpwog",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-5",
+    "slug": "rgisfm",
+    "titleHindi": "Research Grant For In-Service Faculty Members",
+    "titleEnglish": "Research Grant For In-Service Faculty Members",
+    "shortDescription": "Research Grant For In-Service Faculty Members",
+    "state": "all",
+    "category": [
+      "youth",
+      "general"
+    ],
+    "gender": "all",
+    "minAge": 25,
+    "maxAge": 55,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "UGC research grant up to ₹10 Lakh for university & college faculty",
+    "requiredDocuments": [
+      "Faculty Appointment Letter",
+      "Research Proposal",
+      "Institutional NOC"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/rgisfm",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-6",
+    "slug": "post-st",
+    "titleHindi": "Post Matric Scholarship Scheme For The Students Belonging To Scheduled Tribe For Studies In India",
+    "titleEnglish": "Post Matric Scholarship Scheme For The Students Belonging To Scheduled Tribe For Studies In India",
+    "shortDescription": "Post Matric Scholarship Scheme For The Students Belonging To Scheduled Tribe For Studies In India",
+    "state": "all",
+    "category": [
+      "student"
+    ],
+    "gender": "all",
+    "minAge": 15,
+    "maxAge": 35,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "100% tution fee reimbursement + monthly maintenance allowance for ST students",
+    "requiredDocuments": [
+      "ST Caste Certificate",
+      "Income Certificate",
+      "Previous Marksheet",
+      "College Fee Receipt"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/post-st",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-7",
+    "slug": "ip-mea",
+    "titleHindi": "Internship Programme By The Ministry Of External Affairs",
+    "titleEnglish": "Internship Programme By The Ministry Of External Affairs",
+    "shortDescription": "Internship Programme By The Ministry Of External Affairs",
+    "state": "all",
+    "category": [
+      "student",
+      "youth"
+    ],
+    "gender": "all",
+    "minAge": 20,
+    "maxAge": 30,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "Ministry of External Affairs internship with ₹10,000/month stipend",
+    "requiredDocuments": [
+      "College Recommendation Letter",
+      "Graduation Degree / Marksheets",
+      "Photo ID Proof"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/ip-mea",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-8",
+    "slug": "syss",
+    "titleHindi": "Skilled Youth Startup Scheme",
+    "titleEnglish": "Skilled Youth Startup Scheme",
+    "shortDescription": "Skilled Youth Startup Scheme",
+    "state": "all",
+    "category": [
+      "youth",
+      "business"
+    ],
+    "gender": "all",
+    "minAge": 18,
+    "maxAge": 35,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "Startup subsidy & low-interest bank loan for certified skilled youth",
+    "requiredDocuments": [
+      "Skill Certification (ITI/Polytechnic/NSDC)",
+      "Project Proposal",
+      "Aadhaar Card"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/syss",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-9",
+    "slug": "oasas",
+    "titleHindi": "Old Age Samman Allowance",
+    "titleEnglish": "Old Age Samman Allowance",
+    "shortDescription": "Old Age Samman Allowance",
+    "state": "all",
+    "category": [
+      "senior"
+    ],
+    "gender": "all",
+    "minAge": 60,
+    "maxAge": 100,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "₹3,000 prati mah pension vridh nagriko ke samman hetu",
+    "requiredDocuments": [
+      "Age Proof (Voter ID/Aadhaar)",
+      "Family Income Certificate",
+      "Bank Passbook"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/oasas",
+    "lastUpdated": "2026"
+  },
+  {
+    "id": "scheme-10",
+    "slug": "us",
+    "titleHindi": "Udyogini Scheme",
+    "titleEnglish": "Udyogini Scheme",
+    "shortDescription": "Udyogini Scheme",
+    "state": "all",
+    "category": [
+      "woman",
+      "business"
+    ],
+    "gender": "female",
+    "minAge": 18,
+    "maxAge": 55,
+    "maxIncomeLakhsPerYear": 5,
+    "benefitsSummary": "₹3 Lakh tak ka subsidized loan mahila udyamiyo ke vyapar ke liye (30% subsidy)",
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Income Certificate",
+      "BPL Card/Ration Card",
+      "Business Quotation"
+    ],
+    "officialApplyUrl": "https://www.myscheme.gov.in/schemes/us",
+    "lastUpdated": "2026"
+  }
+]
