@@ -8,7 +8,7 @@ export interface UserInput {
   gender: Gender;
   state: string;
   incomeLakhs: number;
-  category: Category;
+  category: Category | 'all';
 }
 
 export function findEligibleSchemes(input: UserInput): Scheme[] {
@@ -19,11 +19,19 @@ export function findEligibleSchemes(input: UserInput): Scheme[] {
     // 2. Gender check
     if (scheme.gender !== 'all' && scheme.gender !== input.gender) return false;
 
-    // 3. State check (agar 'all' hai toh har state ke liye valid hai)
-    if (scheme.state !== 'all' && scheme.state !== input.state.toLowerCase()) return false;
+    // 3. State check
+    if (scheme.state !== 'all' && scheme.state.toLowerCase() !== input.state.toLowerCase()) return false;
 
     // 4. Income check
     if (input.incomeLakhs > scheme.maxIncomeLakhsPerYear) return false;
+
+    // 5. Category check
+    if (input.category && input.category !== 'all') {
+      const cats = Array.isArray(scheme.category) ? scheme.category : [scheme.category];
+      if (!cats.includes(input.category as Category) && !cats.includes('general')) {
+        return false;
+      }
+    }
 
     return true;
   });

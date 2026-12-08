@@ -1,5 +1,17 @@
-export type Category = 'farmer' | 'woman' | 'student' | 'youth' | 'senior' | 'business' | 'general';
-export type Gender = 'all' | 'female' | 'male';
+// types/scheme.ts
+
+export type Category = 
+  | 'farmer' 
+  | 'woman' 
+  | 'student' 
+  | 'youth' 
+  | 'business' 
+  | 'senior' 
+  | 'labour'
+  | 'majdoor'
+  | 'general';
+
+export type Gender = 'all' | 'male' | 'female';
 
 export interface Scheme {
   id: string;

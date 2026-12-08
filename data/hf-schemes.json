@@ -1,0 +1,35 @@
+[
+  {
+    "pdf": {
+      "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/0/pdf/document.pdf?Expires=1796642431&Signature=rSQvxILpYPkUB9aGh8qTAhFStcV06vwMjtaEXYt9K2rzr02FUcjxtHq1xMXQTj7F~cLa14B8x8Hrf8O4Hi~VYCT5FUoKmD37TEVeOcKg2~YOQZTNFWgeHrNWTlm-i-E7OnjxPbIEhcb5v0I7jFGSP48v3D3HEPuqrIjKcdu11Q~9OVkfFXAuNwKhWJROMEVz3h-TMbC~L6iw0yshs3zLZTkU7gAOeYH7YO1B59ewnVMSDOuIpgbkKmvAZ9y3wPyJS4RlwQkEvr1cxIPRZl0cdvySlVdxKw3N2bqdtt-RyEgtHZOTfMlXeaTTZRalBYRLxwkN0DOlU0ZDgb0gK1-gCA__&Key-Pair-Id=K3C0L9WB6U5DUC",
+      "size_bytes": 20691,
+      "thumbnail": {
+        "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/0/pdf/document.pdf.png?Expires=1796642431&Signature=lc3KGmZh4yahxod3-ecbn6~ORfeNIvW08dPDP26W1XyP0Hwad6BuOIPt~uOK-YpxJJEt9Nd-rlPJCq~HjG2GXYd7MApwRz5fzu45N9z6e-x~DLs4OzSfOsbDScISmxuQjz5NXHmeXy7~s-~XQa2AZeqH8STyMjg-GSBy7FPMZPAUS9cIt0rvRPZOMPFtQFtYVGEWgpreoXmUAszUsOOH72lUjGLGIuraAcvlf9bmumrZ6pgM5dhh4FIbrZ3pmqGqu0563jUumrHRYExETy2p6SuvANjjZ6SvefP-5WplVjz13ad94q3WVr7nmDsqvOUauS697ZcZ3bAT2YsNrmm26w__&Key-Pair-Id=K3C0L9WB6U5DUC",
+        "height": 842,
+        "width": 595
+      }
+    }
+  },
+  {
+    "pdf": {
+      "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/1/pdf/document.pdf?Expires=1796642431&Signature=wlRGXpCfUpG-G4UL2xGUTPSavAEfNWV3dIx1JnJbnobzqKhg5ThFaBhLaiczSpyMlh27YddcjRpfrUrJHqR9O0cE74bWfrG2j06ZlB~9ZSXFnARKeOwQf-08hzKiWxgdQSViw60hbYNCI56CDV0SvRpuTy9lv25090Y3gc~t1n~adrLZplyz7lw5iNFNWNdVAMGELTlZcaWBbXZ3jDlGnktOeFYOt5sx1RIy727Cb2W85QF~8cNZPq1xOcJIY7rMByY8eIjcfzJ9GrylJ0N3~mAybMl~LdpqXGdO8H8XxI4THpQHcF0sOCfM6SplXoyz-y6hIyiVSun0ZQ0FH2koiA__&Key-Pair-Id=K3C0L9WB6U5DUC",
+      "size_bytes": 20691,
+      "thumbnail": {
+        "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/1/pdf/document.pdf.png?Expires=1796642431&Signature=tB0i54DJn7LS7FUdbVQF~LpfK7W1WTCG~i4zjj9uKUVgyTOaN0Kneux7Lxjh1oaeN5v7jev3FijMtL02uKyA7~unmludHVCwdLRcRlbjxcGrEi77b0lmfcZzLijSZAsLLju1ke4mL9WVOUIu1vBxM-QmRoXzc2cxbcGgY9aLlyBXhOfulsIG0lTnd8bHT~IfKEJKVOryHkZvs7K0xMWLfrsBzGy9r~0mwIGtevqL4v~PxZ4xNFxLDi8miOMjrg0AeW74YdY3MrIVciHd5WfX-MCj8rQMm0JN8xBrJOkSnZjtNZL1Pb1SrOx6aJ3dXS-08KNe2Em9Pu-v7WibjePwgA__&Key-Pair-Id=K3C0L9WB6U5DUC",
+        "height": 842,
+        "width": 595
+      }
+    }
+  },
+  {
+    "pdf": {
+      "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/2/pdf/document.pdf?Expires=1796642431&Signature=rrQWr3qqhHvM~EUSyJaSnxwOybg4D8uGVz0TQl24BgGb6ZCl-OmQOOYyWmYo1jjYPrdWWHXLbB2YrluzPkqXTMbQqukPpIWLVUB3gSL2IKp4In4O4-qBJpjVqJEtYgJFoS1yQFbFLIV4vd-MumndPuarhvg2X65wj5V0A~PVvng9-hTP39agOGg4LBr9kmXNI3VvEb3snUxksWT4AF859eq3Xdgl2odh18A9EvpvPEi3Krd193qN~1rINkOG-Hcok3AWPzaAT~i2WWBofR1Ij8LG~XFLPXTpgPbbI2C~RHeOz3Aj31pN56ecFYxRSMtrAdAX4r5adWIcEJ7gpYulig__&Key-Pair-Id=K3C0L9WB6U5DUC",
+      "size_bytes": 25583,
+      "thumbnail": {
+        "src": "https://datasets-server.huggingface.co/cached-assets/shrijayan/gov_myscheme/--/2e7a91a1cd99c40d6a584b237022116fa21d2e88/--/default/train/2/pdf/document.pdf.png?Expires=1796642431&Signature=nq00nv2fSv6zMiRcnDcxyu9ycQ6p0NRjXixQOSkrNxvDXoRA-fLaf6qUXN4-7GEtJHYcqu1O2ONCIC6jSiLFeU5TgoWoNXu4v8Xk3WdqYshEsxKEvrWXU7FF43VryiG1yGAoTY0B36MZ4dVfJfkSiFFTmuu5CsDce1jiUblHbHLtkWaMvw-E2lXmNV8XBc-yu0Gbh2ibu4GZ8XVTqCrZVIYrXmD6BdhXN5OqqBQpRXX~W7AUftDmxlE372wKBQd0UfP7I19pC0f88RXPDBcHT2n9nFH5EdZftsKnHxMNGnsNqi8sFJe-KwRHrKpIytd1PZsUaCRf8YY7hFyLVWoh6A__&Key-Pair-Id=K3C0L9WB6U5DUC",
+        "height": 842,
+        "width": 595
+      }
+    }
+  }
+]
