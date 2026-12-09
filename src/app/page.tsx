@@ -10,13 +10,13 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#FAF9F6] text-stone-900">
       {/* Sober Top Header */}
       <header className="border-b border-stone-200 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          <div>
-            <Link href="/" className="flex items-center gap-2">
-              <span className="text-lg font-semibold tracking-tight text-stone-900">
+        <div className="max-w-6xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2">
+          <div className="min-w-0">
+            <Link href="/" className="flex items-center gap-1.5 sm:gap-2 whitespace-nowrap">
+              <span className="text-sm sm:text-lg font-semibold tracking-tight text-stone-900">
                 Jan Kalyan Seva
               </span>
-              <span className="text-[11px] font-medium px-2 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200">
+              <span className="hidden sm:inline-block text-[11px] font-medium px-2 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200">
                 Portal
               </span>
             </Link>
@@ -25,13 +25,14 @@ export default function HomePage() {
             </p>
           </div>
 
-          <nav className="flex items-center gap-5 text-sm text-stone-600">
-            <Link href="/" className="text-stone-900 font-medium">
-              All Schemes ({schemes.length})
+          <nav className="flex items-center gap-3 sm:gap-5 text-xs sm:text-sm text-stone-600 shrink-0">
+            <Link href="/" className="text-stone-900 font-medium whitespace-nowrap">
+              <span className="sm:hidden">Schemes ({schemes.length})</span>
+              <span className="hidden sm:inline">All Schemes ({schemes.length})</span>
             </Link>
             <a
               href="#schemes-list"
-              className="hover:text-stone-900 transition-colors"
+              className="hover:text-stone-900 transition-colors whitespace-nowrap"
             >
               Browse
             </a>
@@ -40,7 +41,7 @@ export default function HomePage() {
       </header>
 
       {/* Main Content */}
-      <main id="schemes-list" className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <main id="schemes-list" className="max-w-6xl mx-auto px-3 sm:px-6 py-6 sm:py-8">
         <EligibilityWizard allSchemes={schemes} />
       </main>
     </div>
